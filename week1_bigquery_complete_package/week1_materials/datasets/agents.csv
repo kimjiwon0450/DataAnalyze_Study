@@ -1,0 +1,16 @@
+agent_id,agent_name,team,specialization,hire_date,avg_satisfaction_score
+Agent_001,Agent 001,Team C,Technical,2020-06-24,4.66
+Agent_002,Agent 002,Team C,Product,2022-02-02,4.74
+Agent_003,Agent 003,Team A,Account,2021-04-07,3.65
+Agent_004,Agent 004,Team C,Account,2020-02-06,4.66
+Agent_005,Agent 005,Team B,Product,2018-07-27,3.53
+Agent_006,Agent 006,Team C,Product,2022-02-08,3.58
+Agent_007,Agent 007,Team C,Sales,2019-11-06,3.78
+Agent_008,Agent 008,Team B,Account,2020-02-10,4.89
+Agent_009,Agent 009,Team B,Billing,2021-08-22,3.88
+Agent_010,Agent 010,Team A,Billing,2018-05-27,4.23
+Agent_011,Agent 011,Team A,Technical,2019-01-06,4.63
+Agent_012,Agent 012,Team C,Billing,2023-03-14,3.54
+Agent_013,Agent 013,Team C,Billing,2023-01-19,4.23
+Agent_014,Agent 014,Team C,Technical,2020-03-11,3.57
+Agent_015,Agent 015,Team B,Sales,2022-05-03,4.93

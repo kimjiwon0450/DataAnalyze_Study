@@ -1,0 +1,151 @@
+customer_id,customer_name,industry,tier,region,signup_date,monthly_value
+CUST-0001,Customer Company 1,Technology,Gold,North America,2020-03-12,708
+CUST-0002,Customer Company 2,Technology,Platinum,North America,2022-03-19,11090
+CUST-0003,Customer Company 3,Healthcare,Bronze,Latin America,2020-02-05,20788
+CUST-0004,Customer Company 4,Retail,Gold,Europe,2021-05-15,48936
+CUST-0005,Customer Company 5,Education,Bronze,North America,2020-05-10,32110
+CUST-0006,Customer Company 6,Retail,Platinum,Europe,2023-02-12,47917
+CUST-0007,Customer Company 7,Education,Silver,Europe,2023-06-04,44700
+CUST-0008,Customer Company 8,Manufacturing,Gold,Asia Pacific,2021-08-21,37070
+CUST-0009,Customer Company 9,Technology,Platinum,Europe,2020-10-13,15355
+CUST-0010,Customer Company 10,Healthcare,Bronze,Europe,2021-02-01,49497
+CUST-0011,Customer Company 11,Retail,Gold,Europe,2021-11-08,6621
+CUST-0012,Customer Company 12,Finance,Platinum,North America,2022-10-30,1700
+CUST-0013,Customer Company 13,Manufacturing,Bronze,Latin America,2023-07-30,27108
+CUST-0014,Customer Company 14,Retail,Gold,Latin America,2020-02-03,37470
+CUST-0015,Customer Company 15,Technology,Silver,North America,2021-04-06,6666
+CUST-0016,Customer Company 16,Manufacturing,Bronze,Europe,2023-08-23,16309
+CUST-0017,Customer Company 17,Retail,Gold,North America,2023-02-04,41504
+CUST-0018,Customer Company 18,Finance,Platinum,Asia Pacific,2021-10-15,37973
+CUST-0019,Customer Company 19,Finance,Gold,Latin America,2021-12-01,49126
+CUST-0020,Customer Company 20,Technology,Platinum,North America,2023-09-15,49723
+CUST-0021,Customer Company 21,Retail,Bronze,Asia Pacific,2020-03-30,33064
+CUST-0022,Customer Company 22,Healthcare,Platinum,North America,2020-08-06,30321
+CUST-0023,Customer Company 23,Healthcare,Bronze,Europe,2023-06-18,32378
+CUST-0024,Customer Company 24,Technology,Platinum,Asia Pacific,2023-01-01,1013
+CUST-0025,Customer Company 25,Technology,Gold,Latin America,2021-02-12,20619
+CUST-0026,Customer Company 26,Healthcare,Silver,North America,2021-11-10,48748
+CUST-0027,Customer Company 27,Manufacturing,Platinum,Europe,2020-08-18,12870
+CUST-0028,Customer Company 28,Manufacturing,Gold,Europe,2020-04-30,33041
+CUST-0029,Customer Company 29,Retail,Bronze,Asia Pacific,2022-11-14,28672
+CUST-0030,Customer Company 30,Education,Bronze,North America,2022-06-15,11191
+CUST-0031,Customer Company 31,Retail,Bronze,Europe,2021-03-17,2976
+CUST-0032,Customer Company 32,Retail,Bronze,North America,2020-01-27,35382
+CUST-0033,Customer Company 33,Education,Silver,Latin America,2020-12-30,22936
+CUST-0034,Customer Company 34,Retail,Platinum,North America,2022-03-25,35078
+CUST-0035,Customer Company 35,Education,Platinum,Asia Pacific,2022-02-13,6982
+CUST-0036,Customer Company 36,Technology,Bronze,Asia Pacific,2020-09-05,10111
+CUST-0037,Customer Company 37,Retail,Silver,Europe,2020-06-07,5837
+CUST-0038,Customer Company 38,Education,Silver,Asia Pacific,2023-02-22,33134
+CUST-0039,Customer Company 39,Retail,Bronze,Europe,2022-12-03,49402
+CUST-0040,Customer Company 40,Education,Gold,Latin America,2022-12-16,5464
+CUST-0041,Customer Company 41,Finance,Silver,North America,2021-02-20,24350
+CUST-0042,Customer Company 42,Manufacturing,Silver,Europe,2021-11-18,25538
+CUST-0043,Customer Company 43,Education,Silver,Latin America,2022-04-27,47192
+CUST-0044,Customer Company 44,Retail,Bronze,North America,2021-12-08,7738
+CUST-0045,Customer Company 45,Healthcare,Platinum,Europe,2022-08-02,19051
+CUST-0046,Customer Company 46,Healthcare,Silver,Latin America,2020-02-08,42333
+CUST-0047,Customer Company 47,Healthcare,Gold,Latin America,2020-06-03,24240
+CUST-0048,Customer Company 48,Retail,Gold,North America,2021-11-05,38280
+CUST-0049,Customer Company 49,Technology,Silver,Latin America,2020-07-20,6367
+CUST-0050,Customer Company 50,Healthcare,Platinum,Europe,2020-11-07,4261
+CUST-0051,Customer Company 51,Manufacturing,Bronze,Europe,2021-07-25,49061
+CUST-0052,Customer Company 52,Manufacturing,Gold,Europe,2022-02-14,43378
+CUST-0053,Customer Company 53,Education,Bronze,Europe,2021-04-08,36234
+CUST-0054,Customer Company 54,Education,Platinum,North America,2022-08-24,17807
+CUST-0055,Customer Company 55,Healthcare,Bronze,North America,2022-06-23,5966
+CUST-0056,Customer Company 56,Retail,Silver,Latin America,2023-06-05,7166
+CUST-0057,Customer Company 57,Manufacturing,Platinum,Asia Pacific,2022-08-04,24699
+CUST-0058,Customer Company 58,Retail,Bronze,Europe,2021-03-03,39306
+CUST-0059,Customer Company 59,Manufacturing,Platinum,Asia Pacific,2021-04-09,28865
+CUST-0060,Customer Company 60,Healthcare,Silver,Europe,2022-11-02,42123
+CUST-0061,Customer Company 61,Healthcare,Gold,Latin America,2022-02-24,21696
+CUST-0062,Customer Company 62,Manufacturing,Silver,Latin America,2021-12-28,21467
+CUST-0063,Customer Company 63,Finance,Silver,Europe,2021-12-02,30921
+CUST-0064,Customer Company 64,Retail,Silver,Asia Pacific,2020-09-07,4509
+CUST-0065,Customer Company 65,Education,Gold,Latin America,2020-07-01,41587
+CUST-0066,Customer Company 66,Retail,Platinum,Latin America,2023-10-09,3161
+CUST-0067,Customer Company 67,Healthcare,Bronze,North America,2020-05-04,7773
+CUST-0068,Customer Company 68,Healthcare,Bronze,Latin America,2023-10-19,10491
+CUST-0069,Customer Company 69,Finance,Gold,Latin America,2020-04-17,48301
+CUST-0070,Customer Company 70,Technology,Platinum,Latin America,2021-08-20,26962
+CUST-0071,Customer Company 71,Retail,Silver,Asia Pacific,2022-07-04,47453
+CUST-0072,Customer Company 72,Finance,Gold,Asia Pacific,2020-11-24,5263
+CUST-0073,Customer Company 73,Retail,Gold,Latin America,2023-02-15,43460
+CUST-0074,Customer Company 74,Healthcare,Bronze,Latin America,2021-01-12,18827
+CUST-0075,Customer Company 75,Finance,Silver,North America,2020-06-01,5141
+CUST-0076,Customer Company 76,Technology,Platinum,Asia Pacific,2022-07-03,4964
+CUST-0077,Customer Company 77,Retail,Gold,North America,2020-12-17,1222
+CUST-0078,Customer Company 78,Retail,Gold,North America,2020-07-15,2241
+CUST-0079,Customer Company 79,Retail,Platinum,North America,2021-09-26,20475
+CUST-0080,Customer Company 80,Education,Bronze,Asia Pacific,2022-09-25,22173
+CUST-0081,Customer Company 81,Retail,Gold,Europe,2021-11-08,18805
+CUST-0082,Customer Company 82,Education,Bronze,Asia Pacific,2020-05-29,42138
+CUST-0083,Customer Company 83,Finance,Platinum,Latin America,2020-10-01,2758
+CUST-0084,Customer Company 84,Healthcare,Silver,Latin America,2020-12-09,22742
+CUST-0085,Customer Company 85,Healthcare,Bronze,North America,2022-09-26,21756
+CUST-0086,Customer Company 86,Healthcare,Bronze,Europe,2020-07-26,41840
+CUST-0087,Customer Company 87,Healthcare,Gold,Asia Pacific,2022-01-30,33163
+CUST-0088,Customer Company 88,Finance,Bronze,Europe,2021-10-20,42398
+CUST-0089,Customer Company 89,Technology,Platinum,Asia Pacific,2021-10-26,2029
+CUST-0090,Customer Company 90,Manufacturing,Gold,Latin America,2021-06-15,24304
+CUST-0091,Customer Company 91,Healthcare,Bronze,North America,2021-10-22,23347
+CUST-0092,Customer Company 92,Retail,Silver,Europe,2020-02-25,24161
+CUST-0093,Customer Company 93,Retail,Platinum,Europe,2021-07-03,28454
+CUST-0094,Customer Company 94,Technology,Gold,Latin America,2023-02-11,40936
+CUST-0095,Customer Company 95,Retail,Bronze,North America,2022-03-11,21050
+CUST-0096,Customer Company 96,Retail,Gold,Europe,2022-09-14,21696
+CUST-0097,Customer Company 97,Retail,Bronze,Asia Pacific,2021-12-25,26740
+CUST-0098,Customer Company 98,Technology,Bronze,North America,2023-08-27,862
+CUST-0099,Customer Company 99,Healthcare,Bronze,North America,2020-01-31,35481
+CUST-0100,Customer Company 100,Retail,Bronze,North America,2022-09-07,35300
+CUST-0101,Customer Company 101,Healthcare,Bronze,Latin America,2020-04-13,37472
+CUST-0102,Customer Company 102,Technology,Silver,Latin America,2020-06-16,40265
+CUST-0103,Customer Company 103,Retail,Silver,Latin America,2022-05-20,14103
+CUST-0104,Customer Company 104,Manufacturing,Gold,Asia Pacific,2020-11-02,25714
+CUST-0105,Customer Company 105,Finance,Gold,Latin America,2022-09-26,31888
+CUST-0106,Customer Company 106,Retail,Gold,North America,2020-09-24,15389
+CUST-0107,Customer Company 107,Education,Bronze,Latin America,2020-01-08,2731
+CUST-0108,Customer Company 108,Technology,Platinum,Asia Pacific,2023-10-25,35879
+CUST-0109,Customer Company 109,Retail,Gold,Latin America,2021-02-22,34159
+CUST-0110,Customer Company 110,Education,Silver,Latin America,2021-10-23,42491
+CUST-0111,Customer Company 111,Retail,Silver,Asia Pacific,2022-08-26,1573
+CUST-0112,Customer Company 112,Manufacturing,Gold,Europe,2020-12-03,24971
+CUST-0113,Customer Company 113,Healthcare,Gold,Europe,2020-06-22,7061
+CUST-0114,Customer Company 114,Technology,Bronze,Latin America,2021-04-16,17633
+CUST-0115,Customer Company 115,Healthcare,Silver,Europe,2020-06-18,49741
+CUST-0116,Customer Company 116,Healthcare,Gold,Europe,2021-12-12,19015
+CUST-0117,Customer Company 117,Finance,Silver,Europe,2021-09-19,20899
+CUST-0118,Customer Company 118,Education,Gold,Asia Pacific,2022-08-14,12232
+CUST-0119,Customer Company 119,Manufacturing,Gold,Europe,2021-08-29,11635
+CUST-0120,Customer Company 120,Retail,Bronze,Asia Pacific,2021-02-05,40018
+CUST-0121,Customer Company 121,Finance,Platinum,North America,2020-06-07,19723
+CUST-0122,Customer Company 122,Manufacturing,Silver,Asia Pacific,2021-06-02,6978
+CUST-0123,Customer Company 123,Retail,Bronze,North America,2020-01-08,31625
+CUST-0124,Customer Company 124,Healthcare,Silver,Latin America,2023-01-21,45039
+CUST-0125,Customer Company 125,Retail,Platinum,Europe,2023-03-23,13464
+CUST-0126,Customer Company 126,Finance,Bronze,Europe,2023-02-18,6951
+CUST-0127,Customer Company 127,Education,Bronze,Asia Pacific,2020-09-22,27073
+CUST-0128,Customer Company 128,Technology,Bronze,Latin America,2023-09-17,45257
+CUST-0129,Customer Company 129,Technology,Bronze,Asia Pacific,2023-04-11,31016
+CUST-0130,Customer Company 130,Technology,Platinum,North America,2022-07-30,24004
+CUST-0131,Customer Company 131,Finance,Platinum,Europe,2022-04-07,41924
+CUST-0132,Customer Company 132,Manufacturing,Platinum,Europe,2023-03-16,15500
+CUST-0133,Customer Company 133,Finance,Gold,Europe,2021-09-09,23950
+CUST-0134,Customer Company 134,Finance,Silver,Latin America,2021-05-18,29290
+CUST-0135,Customer Company 135,Retail,Gold,Latin America,2021-03-24,48956
+CUST-0136,Customer Company 136,Finance,Platinum,Europe,2021-01-17,4295
+CUST-0137,Customer Company 137,Finance,Silver,Europe,2020-11-24,29707
+CUST-0138,Customer Company 138,Healthcare,Gold,Europe,2022-11-26,29955
+CUST-0139,Customer Company 139,Education,Gold,Latin America,2022-05-30,23315
+CUST-0140,Customer Company 140,Retail,Platinum,Latin America,2021-05-24,28237
+CUST-0141,Customer Company 141,Retail,Silver,Europe,2023-09-05,2137
+CUST-0142,Customer Company 142,Retail,Silver,Latin America,2022-10-20,26629
+CUST-0143,Customer Company 143,Healthcare,Platinum,Latin America,2022-12-10,49608
+CUST-0144,Customer Company 144,Retail,Gold,Asia Pacific,2022-12-23,23058
+CUST-0145,Customer Company 145,Education,Silver,North America,2020-02-21,13792
+CUST-0146,Customer Company 146,Healthcare,Bronze,Latin America,2020-09-13,38590
+CUST-0147,Customer Company 147,Manufacturing,Silver,Europe,2020-07-02,18991
+CUST-0148,Customer Company 148,Finance,Gold,Latin America,2020-10-02,42342
+CUST-0149,Customer Company 149,Healthcare,Platinum,Latin America,2021-07-08,10371
+CUST-0150,Customer Company 150,Technology,Gold,Latin America,2023-04-18,27503
